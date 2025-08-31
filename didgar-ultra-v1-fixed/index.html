@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دیدگر — پلتفرم ترجمه و ارتباط چندزبانه</title>
+  <meta name="description" content="دیدگر: ترجمه زنده‌ی گفتار، متن، و تصویر با طراحی فوق‌لاکچری.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/img/icon-64.png">
+  <meta name="theme-color" content="#0ea5e9">
+  <link rel="preload" href="/assets/css/fonts.css" as="style">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <meta name="generator" content="Didgar Ultra Builder">
+  <meta name="build" content="2025-08-31T18:53:39.999052Z">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo"><img src="/assets/img/icon-64.png" alt="" width="28" height="28"><span>دیدگر</span></div>
+    <nav style="display:flex;gap:16px">
+      <a href="#features">امکانات</a>
+      <a href="#demo">دمو</a>
+      <a href="#contact">تماس</a>
+      <a href="/legacy/" target="_blank" rel="noopener">نسخه قبلی</a>
+    </nav>
+  </header>
+
+  <section class="hero container">
+    <span class="badge">نسخه آلفا – Ultra</span>
+    <h1>ترجمه‌ی زنده، کاملاً طبیعی؛ <span style="color:var(--brand)">صدا، احساس، چهره</span> را حفظ کن</h1>
+    <p>پلتفرم چندزبانه‌ی دیدگر، برای جلسات کاری، درمان گفتاری، تماس تصویری، و سفر. طراحی فوق‌لوکس، تجربه‌ی بی‌نقص.</p>
+    <div style="display:flex;gap:12px;margin-top:16px;flex-wrap:wrap">
+      <a class="btn" href="#demo">شروع دمو</a>
+      <a class="btn" href="#features" style="background:linear-gradient(135deg,#22d3ee,#2dd4bf)">معرفی امکانات</a>
+    </div>
+  </section>
+
+  <section id="features" class="section container">
+    <h2>امکانات کلیدی</h2>
+    <p>طراحی تمیز، عملکرد سریع، و آمادگی برای اتصال به موتورهای هوش مصنوعی برتر دنیا.</p>
+    <div class="grid grid-3" style="margin-top:16px">
+      <div class="card"><h3>ترجمه‌ی متن هوشمند</h3><p>پردازش متن با دقت بالا، آماده‌ی اتصال به API ترجمه.</p></div>
+      <div class="card"><h3>گفتار زنده</h3><p>زیرساخت آماده برای STT و TTS؛ تاخیر پایین.</p></div>
+      <div class="card"><h3>ترجمه‌ی تصویری AR</h3><p>جایگذاری متن ترجمه‌شده روی تصویر (front-end آماده).</p></div>
+      <div class="card"><h3>ویدیوکال چندزبانه</h3><p>UI آماده برای ادغام WebRTC و ترجمه همزمان.</p></div>
+      <div class="card"><h3>PWA</h3><p>نصب‌پذیر روی دسکتاپ و موبایل، کش هوشمند.</p></div>
+      <div class="card"><h3>نسخه قبلی شما</h3><p>کامل در پوشه‌ی legacy حفظ شده است.</p></div>
+    </div>
+  </section>
+
+  <section id="demo" class="section container">
+    <h2>پیش‌نمایش ترجمه</h2>
+    <div class="card">
+      <p id="demo-text" data-lang="fa">این یک متن نمایشی برای پیش‌نمایش ترجمه زنده است.</p>
+      <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+        <button id="demo-translate" class="btn">تغییر زبان (دمو)</button>
+        <input class="input" placeholder="متن خود را اینجا وارد کنید (دمو)">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2>ارتباط</h2>
+    <div class="card">
+      <form onsubmit="event.preventDefault();alert('پیام شما دریافت شد (دمو).');">
+        <div class="grid" style="grid-template-columns:1fr 1fr">
+          <input class="input" placeholder="نام">
+          <input class="input" placeholder="ایمیل">
+        </div>
+        <textarea class="input" rows="5" placeholder="پیام"></textarea>
+        <div style="margin-top:12px"><button class="btn" type="submit">ارسال</button></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 Didgar. All rights reserved.
+  </footer>
+
+  <script src="/assets/js/app.js" defer></script>
+</body>
+</html>
